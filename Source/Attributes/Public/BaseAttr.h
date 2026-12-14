@@ -27,7 +27,7 @@ private:
 	 */
 	static uint32 IdCount;
 
-	UPROPERTY(Savegame)
+	UPROPERTY(Savegame, meta = (IgnoreForMemberInitializationTest))
 	uint32 Id = 0;
 
 protected:

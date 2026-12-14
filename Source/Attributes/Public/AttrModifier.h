@@ -30,7 +30,7 @@ struct ATTRIBUTES_API FAttrModifier
 	/* PROPERTIES                                                           */
 	/************************************************************************/
 protected:
-	UPROPERTY(BlueprintReadOnly, Category = Modifier)
+	UPROPERTY(BlueprintReadOnly, Category = Modifier, meta = (IgnoreForMemberInitializationTest))
 	FGuid Guid;
 
 	// We use 4 bytes of alignment for Dirty flags
