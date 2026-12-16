@@ -18,7 +18,7 @@
 			"Name": "Attributes",
 			"Type": "Runtime",
 			"LoadingPhase": "PreDefault",
-			"WhitelistPlatforms": [
+			"PlatformAllowList": [
 				"Win64",
 				"Linux",
 				"Mac",
@@ -30,7 +30,7 @@
 			"Name": "AttributesEditor",
 			"Type": "Editor",
 			"LoadingPhase": "PostEngineInit",
-			"WhitelistPlatforms": [
+			"PlatformAllowList": [
 				"Win64",
 				"Linux",
 				"Mac"
@@ -40,7 +40,7 @@
 			"Name" : "AttributesTest",
 			"Type" : "DeveloperTool",
 			"LoadingPhase" : "PreDefault",
-			"WhitelistPlatforms": [
+			"PlatformAllowList": [
 				"Win64",
 				"Linux",
 				"Mac",
